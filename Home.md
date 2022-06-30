@@ -69,6 +69,8 @@ actividades que el estudiante deberá realizar para completarlas.
 
 En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.
 
+![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/827702182292407c1c11bcbf373af0e60fd9b510/.jpg/DiagramaDelCurso.pdf)
+
 # Material del curso por módulos.
 
 Tal como se describió anteriormente, se recomienda que el estudiante revise, estudie y analice la 
