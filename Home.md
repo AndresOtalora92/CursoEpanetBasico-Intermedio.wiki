@@ -1,6 +1,8 @@
 # Bienvenido al curso de Epanet. Uso y aplicaciones. 
 ![Imagen 1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/b30a070763c8fdd0debdf2836196f1bbc795673b/.jpg/IconoEpanetV3.png)
+
 *Universidad Escuela Colombiana de Ingeniería Julio Garavito*
+
 ***Andrés Humberto Otálora Carmona, andres.otalora@escuelaing.edu.co***
 # Introducción. 
 EPANET es un software de modelación hidráulica de sistemas a presión. Corresponde a un programa de dominio
@@ -49,4 +51,27 @@ de las redes abiertas y redes cerradas en un sistema presurizado.
 
 **5.** Análisis de los resultados para la toma de decisiones utilizando EPANET.
 
-**6.** Conceptualización y aplicación de algunas herramientas complementarias para la programación de EPANET 
+**6.** Conceptualización y aplicación de algunas herramientas complementarias para la programación de EPANET. 
+
+
+# Contenido Programático
+
+Con base en el alcance del curso y los objetivos de aprendizaje definidos en el apartado anterior se ha 
+dividio el curso en tres módulo. El contenido de estos módulos permite que el estudiante aprenda de manera
+gradual y escalonada el uso y aplicación de las herramientas del software. El estudiante no solo podrá
+aplicar el sofwtare, sino también estará en la capacidad de analizar el orden de magnitud de los resultantes
+y podrá tomar decisiones en futuros diseños o planes de gestión. 
+
+A continuación se presentan el contenido programático, con una pequeña descripción de su temática y de las
+actividades que el estudiante deberá realizar para completarlas. 
+
+
+
+En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.
+
+# Material del curso por módulos.
+
+Tal como ya se describió anteriormente, se recomienda que el estudiante revise, estudie y analice la 
+información contenida en cada submódulo, siguiendo el orden definido en el contenido programático. En el 
+caso que el estudiante requiera la certificación del cursos,este deberá realizar las actividades 
+y presentarlas al tutor siguiendo las instrucciones del caso.
