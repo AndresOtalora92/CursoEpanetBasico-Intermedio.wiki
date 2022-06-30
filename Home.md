@@ -39,9 +39,14 @@ de las redes abiertas y redes cerradas en un sistema presurizado.
 
 # Objetivos secundarios del curso. 
 **1.** Conceptualización de los fundamentos de la hidráulica a presión.
+
 **2.** Análisis de las herramientas básicas del software de EPANET.
+
 **3.** Aplicación del software de EPANET en problemas aplicados para la solución de probloemas en sistemas
        de flujo a presión.
+
 **4.** Análisis de de las herramientas avanzadas del software de EPANET.
+
 **5.** Análisis de los resultados para la toma de decisiones utilizando EPANET.
+
 **6.** Conceptualización y aplicación de algunas herramientas complementarias para la programación de EPANET 
