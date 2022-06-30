@@ -1,5 +1,7 @@
 # Bienvenido al curso de Epanet. Uso y aplicaciones. 
 ![Imagen 1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/b30a070763c8fdd0debdf2836196f1bbc795673b/.jpg/IconoEpanetV3.png)
+*Universidad Escuela Colombiana de Ingeniería Julio Garavito*
+***Andrés Humberto Otálora Carmona, andres.otalora@escuelaing.edu.co***
 # Introducción. 
 EPANET es un software de modelación hidráulica de sistemas a presión. Corresponde a un programa de dominio
 púlico, desarrollado por la Agencia de Protección Ambiental de Estados Unidos y difundido ampliamente en 
@@ -27,3 +29,19 @@ geometría, la inclusión de información y los análisis simultaneos para disti
 La versión original del programa fue desarrollada en inglés por la EPA y ha sido traducida al español por 
 varias instituciones. En España y Latinoamérica una de las de mayor difusión es la desarrollada por la 
 Universidad Politécnica de Valencia.
+
+# Objetivo principal del curso. 
+El objetivo general de este curso corresponde al estudio y aplicación del software de simulación hidráulica
+EPANET, en su versión 2.2 en español. El curso se desarrolla a partir de la solición de diferentes ejercicios
+aplicados tomando como punto de partida los fundamentos básicos de la hidráulica a presión, los conceptos de
+conservación de la energía que incluyen los conceptos de pérdidas localizadas y por fricción y los fundamentos
+de las redes abiertas y redes cerradas en un sistema presurizado.
+
+## Objetivos secundarios del curso. 
+**1.** Conceptualización de los fundamentos de la hidráulica a presión.
+**2.** Análisis de las herramientas básicas del software de EPANET.
+**3.** Aplicación del software de EPANET en problemas aplicados para la solución de probloemas en sistemas
+       de flujo a presión.
+**4.** Análisis de de las herramientas avanzadas del software de EPANET.
+**5.** Análisis de los resultados para la toma de decisiones utilizando EPANET.
+**6.** Conceptualización y aplicación de algunas herramientas complementarias para la programación de EPANET 
