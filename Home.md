@@ -81,7 +81,7 @@ los coeficientes de rugosidad de las tuberías. Análisis de las ecuación de p�
 de coeficientes de pérdidas localizadas.
 Ejercicios de aplicación resueltos.
 
-### **TALLER DE APLICACIÓN DE LAS UNIDADES 1.1, 1.2 Y 1.3** 
+### **Taller de aplicación de las unidades 1.1, 1.2 Y 1.3** 
 
 #### **1.4 Conceptos de bombas hidráulicas**
 Descripción de los tipos de bombas hidráulicas. Bombas en serie y en paralelo.
@@ -93,10 +93,12 @@ Conceptos y aplicaciones de sistemas de tuberías denominados abiertos. Ejericio
 #### **1.6 Conceptos de redes cerradas**
 Conceptos y aplicaciones de sistemas de tuberías denominados cerrados. Ejericios de aplicación resueltos.
 
-### **TALLER DE APLICACIÓN DE LAS UNIDADES 1.4, 1.5 Y 1.6** 
+### **Taller de aplicación de las unidades 1.4, 1.5 Y 1.6** 
+
+## Módulo No. 2 - Uso y aplicación básica de EPANET. Ventanas y herramientas
 
 
--En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.-
+*En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.*
 
 ![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/b3f254d5e877a74db76cbd06c4a7780600a4d2e6/.jpg/DiagramasCursoBasico2.jpg)
 
