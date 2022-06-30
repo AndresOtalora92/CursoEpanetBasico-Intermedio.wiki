@@ -65,9 +65,15 @@ y podrá tomar decisiones en futuros diseños o planes de gestión.
 A continuación se presentan el contenido programático, con una pequeña descripción de su temática y de las
 actividades que el estudiante deberá realizar para completarlas. 
 
-## MODULO - 1 CONCEPTOS DE HIDRÁULICA A PRESIÓN
+## Módulo No. 1 - Conceptos básicos de hidráulica a presión
 
-### **1.1 Conceptos generales de flujo a presión**
+#### **1.1 Conceptos generales de flujo a presión**
+Descripción de los conceptos generales de los flujos a presión. Definiciones conceptuales de los fundamentos
+de la hidráulica, descripción y detalle de las ecuaciones básicas que rigen los sistemas presurizados. 
+
+#### **1.2 Conservación de la energía**
+Análisis y aplicación de la ecuación de conservación de energía y de la ecuación de Bernoulli para sistemas
+con flujos a presión. Descripción de las partes que componen las ecuaciones.
 
 En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.
 
