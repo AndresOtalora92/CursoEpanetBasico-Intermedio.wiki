@@ -71,7 +71,7 @@ En la siguiente imagen se presenta el contenido pogramático resumido en un diag
 
 ![Imagen 1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/b30a070763c8fdd0debdf2836196f1bbc795673b/.jpg/IconoEpanetV3.png)
 
-![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/827702182292407c1c11bcbf373af0e60fd9b510/.jpg/DiagramaDelCurso.pdf)
+![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/fa346a4933c2ba4f5c5f52fb34a74d4f30747d2e/.jpg/DiagramasCursoBasico.jpg)
 
 # Material del curso por módulos.
 
