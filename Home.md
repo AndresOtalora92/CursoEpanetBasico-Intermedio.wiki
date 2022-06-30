@@ -75,7 +75,28 @@ de la hidráulica, descripción y detalle de las ecuaciones básicas que rigen l
 Análisis y aplicación de la ecuación de conservación de energía y de la ecuación de Bernoulli para sistemas
 con flujos a presión. Descripción de las partes que componen las ecuaciones.
 
-En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.
+#### **1.3 Pérdidas de energía. Pérdidas localizadas y pérdidas por fricción**
+Descripción de las pérdidas de energía localizadas utilizando la ecuación de Darcy - Weisbach. Revisión de
+los coeficientes de rugosidad de las tuberías. Análisis de las ecuación de pérdidas localizadas. Revisión
+de coeficientes de pérdidas localizadas.
+Ejercicios de aplicación resueltos.
+
+### **TALLER DE APLICACIÓN DE LAS UNIDADES 1.1, 1.2 Y 1.3** 
+
+#### **1.4 Conceptos de bombas hidráulicas**
+Descripción de los tipos de bombas hidráulicas. Bombas en serie y en paralelo.
+Curvas de eficiencia de las bombas. Concepto de NPSH de las bombas. Revisión de sumergencia.
+
+#### **1.5 Conceptos de redes abiertas**
+Conceptos y aplicaciones de sistemas de tuberías denominados abiertos. Ejericios de aplicación resueltos.
+
+#### **1.6 Conceptos de redes cerradas**
+Conceptos y aplicaciones de sistemas de tuberías denominados cerrados. Ejericios de aplicación resueltos.
+
+### **TALLER DE APLICACIÓN DE LAS UNIDADES 1.4, 1.5 Y 1.6** 
+
+
+-En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.-
 
 ![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/b3f254d5e877a74db76cbd06c4a7780600a4d2e6/.jpg/DiagramasCursoBasico2.jpg)
 
