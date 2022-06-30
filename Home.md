@@ -37,7 +37,7 @@ aplicados tomando como punto de partida los fundamentos básicos de la hidráuli
 conservación de la energía que incluyen los conceptos de pérdidas localizadas y por fricción y los fundamentos
 de las redes abiertas y redes cerradas en un sistema presurizado.
 
-## Objetivos secundarios del curso. 
+# Objetivos secundarios del curso. 
 **1.** Conceptualización de los fundamentos de la hidráulica a presión.
 **2.** Análisis de las herramientas básicas del software de EPANET.
 **3.** Aplicación del software de EPANET en problemas aplicados para la solución de probloemas en sistemas
