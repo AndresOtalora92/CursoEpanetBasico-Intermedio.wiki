@@ -71,7 +71,7 @@ En la siguiente imagen se presenta el contenido pogramático resumido en un diag
 
 # Material del curso por módulos.
 
-Tal como ya se describió anteriormente, se recomienda que el estudiante revise, estudie y analice la 
+Tal como se describió anteriormente, se recomienda que el estudiante revise, estudie y analice la 
 información contenida en cada submódulo, siguiendo el orden definido en el contenido programático. En el 
 caso que el estudiante requiera la certificación del cursos,este deberá realizar las actividades 
 y presentarlas al tutor siguiendo las instrucciones del caso.
