@@ -69,9 +69,9 @@ actividades que el estudiante deberá realizar para completarlas.
 
 En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.
 
-![Imagen 1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/b30a070763c8fdd0debdf2836196f1bbc795673b/.jpg/IconoEpanetV3.png)
-
 ![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/fa346a4933c2ba4f5c5f52fb34a74d4f30747d2e/.jpg/DiagramasCursoBasico.jpg)
+
+![Imagen 2a](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/fa346a4933c2ba4f5c5f52fb34a74d4f30747d2e/.jpg/DiagramasCursoBasico.jpg)
 
 # Material del curso por módulos.
 
