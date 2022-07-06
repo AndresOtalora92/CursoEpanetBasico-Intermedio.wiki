@@ -97,6 +97,19 @@ Conceptos y aplicaciones de sistemas de tuberías denominados cerrados. Ejericio
 
 ## Módulo No. 2 - Uso y aplicación básica de EPANET. Ventanas y herramientas
 
+#### **2.1 Generalidades de Epanet**
+Módulo en el que se conocerá las funcionalidades y aplicaciones del software EPANET. Se describirán las partes,
+ventanas y herramientas que conforman el software.
+
+#### **2.2 Trazado de la red. Esquelo del modelo hidráulico**
+Se aprenderá a realizar el trazado de una red hidráulica a presión a partir del desarrollo de un ejercicio 
+aplicado. Se revisaran varias metodologías para realizar el trazado de una red utilizando las herramientas
+propias de Epanet y utilizando herramientas de otros software.
+
+#### **2.3 Alimentación del modelo Epanet. Elementos de la red**
+Un vez se tenga el esqueleto de la red se dispondrá aprender como ingresar los diferentes características 
+de elementos que componen la red tales como sus diámetros, longitdunes, nodos y materiales. En este módulo se 
+enseñarán las herramientas que permiten adicionar, editar y eliminar accesorios, nodos, tanques y bombas. 
 
 *En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.*
 
