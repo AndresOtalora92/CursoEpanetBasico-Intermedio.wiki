@@ -111,6 +111,20 @@ Un vez se tenga el esqueleto de la red se dispondrá aprender como ingresar los 
 de elementos que componen la red tales como sus diámetros, longitdunes, nodos y materiales. En este módulo se 
 enseñarán las herramientas que permiten adicionar, editar y eliminar accesorios, nodos, tanques y bombas. 
 
+### **Taller de aplicación de las unidades 2.1, 2.2 Y 2.3** 
+
+#### **2.4 Resultados. Análisis y revisión.**
+
+Con la red construida, los accesorios definidos y las características de la red ingresos al modelo se 
+procede a realizar las simulaciones y con ello extraer y analizar los resultados. Se explicarán las diferentes
+herramientas de análisis de resultados de las simulaciones. También se realizarán análisis
+utilizando herramientas de Office a partir de los datos extraidos del Epanet y utilizando 
+los conceptos de hidráulica a presión.
+
+
+
+### **Taller de aplicación de la unidad 2.4** 
+
 *En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.*
 
 ![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/b3f254d5e877a74db76cbd06c4a7780600a4d2e6/.jpg/DiagramasCursoBasico2.jpg)
