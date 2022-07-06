@@ -95,6 +95,7 @@ Conceptos y aplicaciones de sistemas de tuberías denominados cerrados. Ejericio
 
 ### **Taller de aplicación de las unidades 1.4, 1.5 Y 1.6** 
 
+
 ## Módulo No. 2 - Uso y aplicación básica de EPANET. Ventanas y herramientas
 
 #### **2.1 Generalidades de Epanet**
@@ -114,7 +115,6 @@ enseñarán las herramientas que permiten adicionar, editar y eliminar accesorio
 ### **Taller de aplicación de las unidades 2.1, 2.2 Y 2.3** 
 
 #### **2.4 Resultados. Análisis y revisión.**
-
 Con la red construida, los accesorios definidos y las características de la red ingresos al modelo se 
 procede a realizar las simulaciones y con ello extraer y analizar los resultados. Se explicarán las diferentes
 herramientas de análisis de resultados de las simulaciones. También se realizarán análisis
@@ -122,12 +122,44 @@ utilizando herramientas de Office a partir de los datos extraidos del Epanet y u
 los conceptos de hidráulica a presión.
 
 
+## Módulo No. 3 - Uso y aplicación intermedia de EPANET. 
+
+#### **3.1 Demanda variable.**
+Es posible definir demandas variables en cada uno de los nodos que componen una red. Este módulo pretende dar a 
+conocer la aplicación de la herramienta del Epanet a partir de un ejercicio aplicado de un sistema de hidráulico
+a presión con demanda variable.
+
+#### **3.2 Ecuaciones para el cálculo de las pérdidas por fricción. Variación de los resultados.**
+En este módulo se describe conceptualmente las diferentes ecuaciones que utiliza Epanet para la determinación de las 
+pérdidas por fricción en los sistemas a presión. Se realizará una comparación de los resultaos evaluando, para un
+mismo problema práctico, las diferentes ecuaciones de pérdidas de energía. 
+
+#### **3.3 Inclusión de rociadores.**
+A partir de un ejercicio práctico se analizan las metodologías para la definición de rociadores (emisores) 
+utilizando las herramientas de Epanet.
+
+#### **3.4 Curvas de rendimiento.**
+A partir de un ejercicio práctico se incluirán curvas de rendimiento en una bomba hidráulica que alimentará
+una red de drenaje a presión. Se analizarán las características de una curva de rendimiento real antes de 
+aplicarlo al proyecto en Epanet.
+
+#### **3.5 Tanque de alimentación asimétricos.**
+A partir de un ejercicio práctico se incluirán tanques de alimentación con formas asimétrica (diferentes a un 
+cubo o a un paralelepipedo) en un sistema hidráulico con una red de flujo a presión. Se analizarán las curvas
+de alimentación a partir de las curvas de capacidad o curvas de volumen de tanques asimétricos. 
+
+### **Taller de aplicación de la unidad 3.1, 3.2, 3.3, 3.4 y 3.5** 
+
+#### **3.6 Programación en Epanet.**
+A partir de diferentes herramientas de programación se realiza cargue de información, edición de parámetros
+y análisis de información utilizando diferentes programadores de consola, entre ellos la integración de Epanet
+y Python.     
 
 ### **Taller de aplicación de la unidad 2.4** 
 
 *En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.*
 
-![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/b3f254d5e877a74db76cbd06c4a7780600a4d2e6/.jpg/DiagramasCursoBasico2.jpg)
+![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/817dcef56340f2e95f2e3c6337da5fd4f3eaf50a/.jpg/DiagramasCursoBasico3.jpg)
 
 # Material del curso por módulos.
 
