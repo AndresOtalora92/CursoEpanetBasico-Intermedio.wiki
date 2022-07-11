@@ -67,23 +67,23 @@ actividades que el estudiante deberá realizar para completarlas.
 
 ## Módulo No. 1 - Conceptos básicos de hidráulica a presión
 
-#### **1.1 Conceptos generales de flujo a presión** [Link del módulo 1.1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/main/ModulosClases/Modulo%20No.%201/Home.md)
+#### **1.1 Conceptos generales de flujo a presión** [Link del módulo 1.1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.1.md)
 Descripción de los conceptos generales de los flujos a presión. Definiciones conceptuales de los fundamentos
 de la hidráulica, descripción y detalle de las ecuaciones básicas que rigen los sistemas presurizados. 
 
-#### **1.2 Conservación de la energía** [Link del módulo 1.2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/tree/main/ModulosClases/Modulo%20No.%202)
+#### **1.2 Conservación de la energía** [Link del módulo 1.2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.2.md)
 Análisis y aplicación de la ecuación de conservación de energía y de la ecuación de Bernoulli para sistemas
 con flujos a presión. Descripción de las partes que componen las ecuaciones.
 
-#### **1.3 Pérdidas de energía. Pérdidas localizadas y pérdidas por fricción** [Link del módulo 1.3](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/main/ModulosClases/Modulo%20No.%201/Modulo%201.3.md)
+#### **1.3 Pérdidas de energía. Pérdidas localizadas y pérdidas por fricción** [Link del módulo 1.3](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.3.md)
 Descripción de las pérdidas de energía localizadas utilizando la ecuación de Darcy - Weisbach. Revisión de
 los coeficientes de rugosidad de las tuberías. Análisis de las ecuación de pérdidas localizadas. Revisión
 de coeficientes de pérdidas localizadas.
 Ejercicios de aplicación resueltos.
 
-### **Taller de aplicación de las unidades 1.1, 1.2 Y 1.3** 
+### **Taller de aplicación de las unidades 1.1, 1.2 Y 1.3** [Ejercicio No. 1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.4.md) 
 
-#### **1.4 Conceptos de bombas hidráulicas** [Link del módulo 1.4](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/main/ModulosClases/Modulo%20No.%201/Modulo%201.4.md)
+#### **1.4 Conceptos de bombas hidráulicas** [Link del módulo 1.4](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.4.md)
 Descripción de los tipos de bombas hidráulicas. Bombas en serie y en paralelo.
 Curvas de eficiencia de las bombas. Concepto de NPSH de las bombas. Revisión de sumergencia.
 
