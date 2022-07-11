@@ -67,7 +67,7 @@ actividades que el estudiante deberá realizar para completarlas.
 
 ## Módulo No. 1 - Conceptos básicos de hidráulica a presión
 
-#### **1.1 Conceptos generales de flujo a presión**![Modulo1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/main/ModulosClases/Modulo%20No.%201/Home.md)
+[#### **1.1 Conceptos generales de flujo a presión**] (https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/main/ModulosClases/Modulo%20No.%201/Home.md)
 Descripción de los conceptos generales de los flujos a presión. Definiciones conceptuales de los fundamentos
 de la hidráulica, descripción y detalle de las ecuaciones básicas que rigen los sistemas presurizados. 
 
