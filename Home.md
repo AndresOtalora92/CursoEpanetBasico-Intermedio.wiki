@@ -161,7 +161,7 @@ y Python.
 
 ![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/817dcef56340f2e95f2e3c6337da5fd4f3eaf50a/.jpg/DiagramasCursoBasico3.jpg)
 
-# Material del curso por módulos.
+# Material del curso por módulos. Notas aclararorias
 
 Tal como se describió anteriormente, se recomienda que el estudiante revise, estudie y analice la 
 información contenida en cada submódulo, siguiendo el orden definido en el contenido programático. En el 
