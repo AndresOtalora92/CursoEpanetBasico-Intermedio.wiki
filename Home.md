@@ -159,7 +159,7 @@ y Python.
 
 *En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.*
 
-![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/817dcef56340f2e95f2e3c6337da5fd4f3eaf50a/.jpg/DiagramasCursoBasico3.jpg)
+![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/.jpg/DiagramasCursoBasico2.jpg)
 
 # Material del curso por módulos. Notas aclararorias
 
