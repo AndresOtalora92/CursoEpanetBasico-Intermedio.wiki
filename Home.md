@@ -76,7 +76,7 @@ actividades que el estudiante deberá realizar para completarlas.
 
 #### **1.1 Conceptos generales de flujo a presión** [Link del módulo 1.1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/9b530c6b8d52ef70c416b8024128c1cb0f903bb0/ModulosClases/Modulo%20No.%201/Modulo%201.1.md)
 Descripción de los conceptos generales de los flujos a presión. Definiciones conceptuales de los fundamentos
-de la hidráulica, descripción y detalle de las ecuaciones básicas que rigen los sistemas presurizados. 
+de la hidráulica, descripción y detalle de las ecuaciones básicas que rigen los sistemas presurizados.... 
 
 #### **1.2 Conservación de la energía** [Link del módulo 1.2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.2.md)
 Análisis y aplicación de la ecuación de conservación de energía y de la ecuación de Bernoulli para sistemas
