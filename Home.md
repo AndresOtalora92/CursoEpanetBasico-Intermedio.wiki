@@ -111,7 +111,7 @@ actividades que el estudiante deberá realizar para completarlas.
 
 <div align="center">
 
-  <img src="https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/3f28563537061525bcb606897ba88d3ff311fd89/.jpg/DiagramasCursob.svg" width="600px">
+  <img src="https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/3f28563537061525bcb606897ba88d3ff311fd89/.jpg/DiagramasCursob.svg" width="500px">
 
 </div>
 
