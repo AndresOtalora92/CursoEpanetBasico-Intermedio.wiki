@@ -74,33 +74,16 @@ actividades que el estudiante deberá realizar para completarlas.
 
 ## Módulo No. 1 - Conceptos básicos de hidráulica a presión
 
-| Actividad | Alcance                                                                                                                                                                                                             | 
-|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| [Conceptos generales de flujo a presión](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/9b530c6b8d52ef70c416b8024128c1cb0f903bb0/ModulosClases/Modulo%20No.%201/Modulo%201.1.md) | Descripción de los conceptos generales de los flujos a presión. Definiciones conceptuales de los fundamentos de la hidráulica, descripción y detalle de las ecuaciones básicas que rigen los sistemas presurizados. | 
-| [Conservación de la energía](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.2.md) | Análisis y aplicación de la ecuación de conservación de energía y de la ecuación de Bernoulli para sistemas con flujos a presión. Descripción de las partes que componen las ecuaciones. |  
-
-
-
-#### **1.3 Pérdidas de energía. Pérdidas localizadas y pérdidas por fricción** [Link del módulo 1.3](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.3.md)
-Descripción de las pérdidas de energía localizadas utilizando la ecuación de Darcy - Weisbach. Revisión de
-los coeficientes de rugosidad de las tuberías. Análisis de las ecuación de pérdidas localizadas. Revisión
-de coeficientes de pérdidas localizadas.
-Ejercicios de aplicación resueltos.
-
-### **Taller de aplicación de las unidades 1.1, 1.2 Y 1.3** [Ejercicio No. 1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.4.md) 
-
-#### **1.4 Conceptos de bombas hidráulicas** [Link del módulo 1.4](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.4.md)
-Descripción de los tipos de bombas hidráulicas. Bombas en serie y en paralelo.
-Curvas de eficiencia de las bombas. Concepto de NPSH de las bombas. Revisión de sumergencia.
-
-#### **1.5 Conceptos de redes abiertas**
-Conceptos y aplicaciones de sistemas de tuberías denominados abiertos. Ejericios de aplicación resueltos.
-
-#### **1.6 Conceptos de redes cerradas**
-Conceptos y aplicaciones de sistemas de tuberías denominados cerrados. Ejericios de aplicación resueltos.
-
-### **Taller de aplicación de las unidades 1.4, 1.5 Y 1.6** 
-
+| Actividad   | Alcance                                                                                                                                                                                                                                                      | 
+|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [Conceptos generales de flujo a presión](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/9b530c6b8d52ef70c416b8024128c1cb0f903bb0/ModulosClases/Modulo%20No.%201/Modulo%201.1.md)                            | Descripción de los conceptos generales de los flujos a presión. Definiciones conceptuales de los fundamentos de la hidráulica. Descripción y detalle de las ecuaciones básicas que rigen los sistemas presurizados.                                          | 
+| [Conservación de la energía](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.2.md)                                        | Análisis y aplicación de la ecuación de conservación de energía. Aplicación de la ecuación de Bernoulli para sistemas con flujos a presión. Descripción de las partes que componen las ecuaciones.                                                           |  
+| [Pérdidas de energía. Pérdidas localizadas y pérdidas por fricción](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.3.md) | Descripción de las pérdidas de energía localizadas utilizando la ecuación de Darcy - Weisbach.Revisión de los coeficientes de rugosidad de las tuberías. Análisis de las ecuación de pérdidas localizadas. Revisión de coeficientes de pérdidas localizadas. |  
+| [Taller de aplicación de las tres unidades anteriores](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.4.md)             | Planteamiento de ejercicios resueltos de lo numerales anteriores. Planteamiento de ejercicios para que el estudiante resuelva.                                                                                                                               |  
+| [Conceptos de bombas hidráulicas](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.4.md)                                   | Descripción de los tipos de bombas hidráulicas. Bombas en serie y en paralelo. Curvas de eficiencia de las bombas. Concepto de NPSH de las bombas. Revisión de sumergencia                                                                                   |  
+| [Conceptos de redes abiertas](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.4.md)                                       | Conceptos y aplicaciones de redes de tuberías abiertas.                                                                                                                                                                                                      | 
+| [Conceptos de redes cerradas](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.4.md) | Conceptos y aplicaciones de redes de tuberías cerradas.                                                                                                                                                                                                      |
+| [Taller de aplicación de las tres unidades anteriores](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.4.md) | Planteamiento de ejercicios resueltos de lo numerales anteriores. Planteamiento de ejercicios para que el estudiante resuelva.                                                                                                                               | 
 
 ## Módulo No. 2 - Uso y aplicación básica de EPANET. Ventanas y herramientas
 
