@@ -74,43 +74,30 @@ actividades que el estudiante deberá realizar para completarlas.
 
 ## Módulo No. 1 - Conceptos básicos de hidráulica a presión
 
-| Actividad   | Alcance                                                                                                                                                                                                                                                      | 
-|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Actividad   | Alcance                                             | 
+|-------------|------------------------------------------------|
 | [Conceptos generales de flujo a presión](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/Conceptos%20generales%20de%20flujo%20a%20presi%C3%B3n.md)                            | Descripción de los conceptos generales de los flujos a presión. Definiciones conceptuales de los fundamentos de la hidráulica. Descripción y detalle de las ecuaciones básicas que rigen los sistemas presurizados.                                          | 
-| [Conservación de la energía](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/Conservaci%C3%B3n%20de%20la%20energ%C3%ADa.md)                                        | Análisis y aplicación de la ecuación de conservación de energía. Aplicación de la ecuación de Bernoulli para sistemas con flujos a presión. Descripción de las partes que componen las ecuaciones.                                                           |  
+| [Conservación de la energía](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/Conservaci%C3%B3n%20de%20la%20energ%C3%ADa.md)                                        | Análisis y aplicación de la ecuación de conservación de energía. Aplicación de la ecuación de Bernoulli para sistemas con flujos a presión. Descripción de las partes que componen las ecuaciones.|  
 | [Pérdidas de energía. Pérdidas localizadas y pérdidas por fricción](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/P%C3%A9rdidas%20de%20energ%C3%ADa.%20P%C3%A9rdidas%20localizadas%20y%20p%C3%A9rdidas%20por%20fricci%C3%B3n.md) | Descripción de las pérdidas de energía localizadas utilizando la ecuación de Darcy - Weisbach.Revisión de los coeficientes de rugosidad de las tuberías. Análisis de las ecuación de pérdidas localizadas. Revisión de coeficientes de pérdidas localizadas. |  
-| [Conceptos de bombas hidráulicas](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/Conceptos%20de%20bombas%20hidr%C3%A1ulicas.md)                                   | Descripción de los tipos de bombas hidráulicas. Bombas en serie y en paralelo. Curvas de eficiencia de las bombas. Concepto de NPSH de las bombas. Revisión de sumergencia                                                                                   |  
-| [Conceptos de redes abiertas](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/Conceptos%20de%20redes%20abiertas.md)                                       | Conceptos y aplicaciones de redes de tuberías abiertas.                                                                                                                                                                                                      | 
-| [Conceptos de redes cerradas](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/Conceptos%20de%20redes%20cerradas.md) | Conceptos y aplicaciones de redes de tuberías cerradas.                                                                                                                                                                                                      |
-| [Taller de aplicación de las unidades anteriores](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/Taller%20de%20aplicaci%C3%B3n%20de%20las%20tres%20unidades%20anteriores.md) | Planteamiento de ejercicios resueltos de lo numerales anteriores. Planteamiento de ejercicios para que el estudiante resuelva.                                                                                                                               | 
+| [Conceptos de bombas hidráulicas](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/Conceptos%20de%20bombas%20hidr%C3%A1ulicas.md)                                   | Descripción de los tipos de bombas hidráulicas. Bombas en serie y en paralelo. Curvas de eficiencia de las bombas. Concepto de NPSH de las bombas. Revisión de sumergencia  |  
+| [Conceptos de redes abiertas](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/Conceptos%20de%20redes%20abiertas.md)                                       | Conceptos y aplicaciones de redes de tuberías abiertas.   | 
+| [Conceptos de redes cerradas](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/Conceptos%20de%20redes%20cerradas.md) | Conceptos y aplicaciones de redes de tuberías cerradas.    |
+| [Taller de aplicación de las unidades anteriores](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/be22d58a4322199c62bd8b9341fdd5a6a01f2e17/ModulosClases/Modulo%20No.%201/Taller%20de%20aplicaci%C3%B3n%20de%20las%20tres%20unidades%20anteriores.md) | Planteamiento de ejercicios resueltos de los numerales anteriores. Planteamiento de ejercicios para que el estudiante pueda practicar lo aprendido.  | 
 
 ## Módulo No. 2 - Uso y aplicación básica de EPANET. Ventanas y herramientas
 
-#### **2.1 Generalidades de Epanet**
-Módulo en el que se conocerá las funcionalidades y aplicaciones del software EPANET. Se describirán las partes,
-ventanas y herramientas que conforman el software.
-
-#### **2.2 Trazado de la red. Esquelo del modelo hidráulico**
-Se aprenderá a realizar el trazado de una red hidráulica a presión a partir del desarrollo de un ejercicio 
-aplicado. Se revisaran varias metodologías para realizar el trazado de una red utilizando las herramientas
-propias de Epanet y utilizando herramientas de otros software.
-
-#### **2.3 Alimentación del modelo Epanet. Elementos de la red**
-Un vez se tenga el esqueleto de la red se dispondrá aprender como ingresar los diferentes características 
-de elementos que componen la red tales como sus diámetros, longitdunes, nodos y materiales. En este módulo se 
-enseñarán las herramientas que permiten adicionar, editar y eliminar accesorios, nodos, tanques y bombas. 
-
-### **Taller de aplicación de las unidades 2.1, 2.2 Y 2.3** 
-
-#### **2.4 Resultados. Análisis y revisión.**
-Con la red construida, los accesorios definidos y las características de la red ingresos al modelo se 
-procede a realizar las simulaciones y con ello extraer y analizar los resultados. Se explicarán las diferentes
-herramientas de análisis de resultados de las simulaciones. También se realizarán análisis
-utilizando herramientas de Office a partir de los datos extraidos del Epanet y utilizando 
-los conceptos de hidráulica a presión.
-
+| Actividad                                                                                    | Alcance                                                                                                                                                                                                                                                                                                                                                                                         | 
+|----------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Generalidades de Epanet                                                                      | Detalle de las funcionalidades y aplicaciones del software EPANET. Descripción de las partes, ventanas y herramientas que conforman el software.                                                                                                                                                                                                                                                | 
+| Elaboración y trazado de una red hidráulica. Construcción del esqueleto del modelo hidráulico | Detalle de las funcionalidades y aplicaciones del software EPANET. Descripción de las partes, ventanas y herramientas que conforman el software.                                                                                                                                                                                                                                                | 
+| Alimentación del modelo Epanet. Elementos de la red| Un vez construido el esqueleto de la red, se ingresarán los elementos complementarios que componen la red. Entre los elementos y características de la red que se aprenderán a ingresar al modelo se tiene: diámetros, longitudes, nodos y coeficientes de rugosidad. En este módulo se enseñarán las herramientas que permiten adicionar,editar y eliminar accesorios, nodos, tanques y bombas. | 
+|Resultados. Análisis y revisión| Con la red construida, los accesorios definidos y las características de la red, se describirán los procedimientos para la ejecución del modelo hidráulico y la extración de los resultados. Se aprenderá metodología para el análisis de la información utilizando herramientas de Office, herramientas SIG y las herramientas integradas directamente en EPANET.                              | 
+|Taller de aplicación de las unidades anteriores| Planteamiento de ejercicios resueltos de los numerales anteriores. Planteamiento de ejercicios para que el estudiante pueda practicar lo aprendido.                                                                                                                                                                                                                                    | 
 
 ## Módulo No. 3 - Uso y aplicación intermedia de EPANET. 
+
+
+
 
 #### **3.1 Demanda variable.**
 Es posible definir demandas variables en cada uno de los nodos que componen una red. Este módulo pretende dar a 
