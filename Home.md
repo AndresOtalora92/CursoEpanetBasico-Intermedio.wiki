@@ -109,7 +109,7 @@ actividades que el estudiante deberá realizar para completarlas.
 
 *En la siguiente imagen se presenta el contenido programático resumido en un diagrama de flujo.*
 
-[![Imagen 1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/b3ae5c0ccc518809e177dc2267e3140696f86299/.jpg/DiagramasCursoA.svg)](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/b3ae5c0ccc518809e177dc2267e3140696f86299/.jpg/DiagramasCursoA.svg)
+[![Imagen 1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/3f28563537061525bcb606897ba88d3ff311fd89/.jpg/DiagramasCursob.svg)](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/3f28563537061525bcb606897ba88d3ff311fd89/.jpg/DiagramasCursob.svg)
 
 # Material del curso por módulos. Notas aclararorias
 
