@@ -109,8 +109,6 @@ actividades que el estudiante deberá realizar para completarlas.
 
 *En la siguiente imagen se presenta el contenido programático resumido en un diagrama de flujo.*
 
-[![Imagen 1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/3f28563537061525bcb606897ba88d3ff311fd89/.jpg/DiagramasCursob.svg)](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/3f28563537061525bcb606897ba88d3ff311fd89/.jpg/DiagramasCursob.svg)
-
 <div align="center">
 
   <img src="https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/3f28563537061525bcb606897ba88d3ff311fd89/.jpg/DiagramasCursob.svg" width="600px">
