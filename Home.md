@@ -74,13 +74,12 @@ actividades que el estudiante deberá realizar para completarlas.
 
 ## Módulo No. 1 - Conceptos básicos de hidráulica a presión
 
-#### **1.1 Conceptos generales de flujo a presión** [Link del módulo 1.1](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/9b530c6b8d52ef70c416b8024128c1cb0f903bb0/ModulosClases/Modulo%20No.%201/Modulo%201.1.md)
-Descripción de los conceptos generales de los flujos a presión. Definiciones conceptuales de los fundamentos
-de la hidráulica, descripción y detalle de las ecuaciones básicas que rigen los sistemas presurizados.... 
+| Actividad | Alcance                                                                                                                                                                                                             | 
+|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [Conceptos generales de flujo a presión](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/9b530c6b8d52ef70c416b8024128c1cb0f903bb0/ModulosClases/Modulo%20No.%201/Modulo%201.1.md) | Descripción de los conceptos generales de los flujos a presión. Definiciones conceptuales de los fundamentos de la hidráulica, descripción y detalle de las ecuaciones básicas que rigen los sistemas presurizados. | 
+| [Conservación de la energía](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.2.md) | Análisis y aplicación de la ecuación de conservación de energía y de la ecuación de Bernoulli para sistemas con flujos a presión. Descripción de las partes que componen las ecuaciones. |  
 
-#### **1.2 Conservación de la energía** [Link del módulo 1.2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.2.md)
-Análisis y aplicación de la ecuación de conservación de energía y de la ecuación de Bernoulli para sistemas
-con flujos a presión. Descripción de las partes que componen las ecuaciones.
+
 
 #### **1.3 Pérdidas de energía. Pérdidas localizadas y pérdidas por fricción** [Link del módulo 1.3](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/ModulosClases/Modulo%20No.%201/Modulo%201.3.md)
 Descripción de las pérdidas de energía localizadas utilizando la ecuación de Darcy - Weisbach. Revisión de
