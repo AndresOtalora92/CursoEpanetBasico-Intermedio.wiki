@@ -97,42 +97,16 @@ actividades que el estudiante deberá realizar para completarlas.
 ## Módulo No. 3 - Uso y aplicación intermedia de EPANET. 
 
 
+| Actividad                                                                                                 | Alcance                                                                                                                                                                                                                                                                                                | 
+|-----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Inclusión de demanda variable en los nodos                                                                | Se definirán demandas variables en en los nodos que componen la red. Se describirá su aplicación real y se evaluarán los resultados a partir de la definición de diferentes tasas de demanda.                                                                                                          | 
+| Ecuaciones para el cálculo de las pérdidas por fricción. Análisis de la variación de los resultados | En este módulo se describe conceptualmente las diferentes ecuaciones que utiliza Epanet para la determinación de las pérdidas por fricción en los sistemas a presión. Se realizará una comparación de los resultados, modificando las ecuaciones que estiman las pérdidas de energía.                  | 
+|Inclusión de rociadores| Utilizando las herramientas de Epanet se simularán los accesorios tipo rociadores en sistema hidráulico a presión.                                                                                                                                                                                     | 
+|Curvas de rendimiento| Utilizando las herramientas de Epanet se incluirán curvas de rendimiento de bombas hidráulicas. Se analizarán las características de una curva de rendimiento real y se analizará la variación de los caudales en un sistema hidráulico a presión cuando variando la curva de rendimiento de una bomba | 
+|Tanque de alimentación asimétricos| Utilizando las herramientas de Epanet se incluirán tanques de alimentación con formas asimétrica (diferentes a un cubo o a un paralelepipedo) en un sistema hidráulico con una red de flujo a presión.                                                                                                 | 
+| Programación en Epanet.| A partir de diferentes herramientas de programación se realizará el cargue de información, edición de parámetros y análisis de información utilizando diferentes programadores de consola, entre ellos la integración de Epanet y Python                                                               | 
 
-
-#### **3.1 Demanda variable.**
-Es posible definir demandas variables en cada uno de los nodos que componen una red. Este módulo pretende dar a 
-conocer la aplicación de la herramienta del Epanet a partir de un ejercicio aplicado de un sistema de hidráulico
-a presión con demanda variable.
-
-#### **3.2 Ecuaciones para el cálculo de las pérdidas por fricción. Variación de los resultados.**
-En este módulo se describe conceptualmente las diferentes ecuaciones que utiliza Epanet para la determinación de las 
-pérdidas por fricción en los sistemas a presión. Se realizará una comparación de los resultaos evaluando, para un
-mismo problema práctico, las diferentes ecuaciones de pérdidas de energía. 
-
-#### **3.3 Inclusión de rociadores.**
-A partir de un ejercicio práctico se analizan las metodologías para la definición de rociadores (emisores) 
-utilizando las herramientas de Epanet.
-
-#### **3.4 Curvas de rendimiento.**
-A partir de un ejercicio práctico se incluirán curvas de rendimiento en una bomba hidráulica que alimentará
-una red de drenaje a presión. Se analizarán las características de una curva de rendimiento real antes de 
-aplicarlo al proyecto en Epanet.
-
-#### **3.5 Tanque de alimentación asimétricos.**
-A partir de un ejercicio práctico se incluirán tanques de alimentación con formas asimétrica (diferentes a un 
-cubo o a un paralelepipedo) en un sistema hidráulico con una red de flujo a presión. Se analizarán las curvas
-de alimentación a partir de las curvas de capacidad o curvas de volumen de tanques asimétricos. 
-
-### **Taller de aplicación de la unidad 3.1, 3.2, 3.3, 3.4 y 3.5** 
-
-#### **3.6 Programación en Epanet.**
-A partir de diferentes herramientas de programación se realiza cargue de información, edición de parámetros
-y análisis de información utilizando diferentes programadores de consola, entre ellos la integración de Epanet
-y Python.     
-
-### **Taller de aplicación de la unidad 2.4** 
-
-*En la siguiente imagen se presenta el contenido pogramático resumido en un diagrama de flujo.*
+*En la siguiente imagen se presenta el contenido programático resumido en un diagrama de flujo.*
 
 [![Imagen 2](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/.jpg/DiagramasCursoBasico2.jpg)](https://github.com/AndresOtalora92/CursoEpanetBasico-Intermedio/blob/5df6548685e0261d9135b85827ca96ac61b6b940/.jpg/DiagramasCursoBasico2.jpg)
 
