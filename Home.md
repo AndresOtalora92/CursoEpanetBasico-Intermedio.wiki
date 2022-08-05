@@ -12,12 +12,17 @@
 
 
 # Introducción. 
+
+Un modelo númerico corresponde Todos los modelos numéricos son representaciones de la física que domina el comportamiento de un sistema. En el caso particular de la hidráulica, existen diferentes aproximaciones numéricas a los fenómenos físicos que determinan el comportamiento del flujo en un canal a superficie libre. En el caso particular del flujo permanente unidimensional, los modelos hidráulicos buscan estimar numéricamente la profundidad de la lámina de agua utilizando los conceptos del flujo gradualmente variado, conservación de la masa y conservaciones de la energía.
+
+# EPANET. Historia. 
+
 EPANET es un software de modelación hidráulica de sistemas a presión. Corresponde a un programa de dominio
 púlico, desarrollado por la Agencia de Protección Ambiental de Estados Unidos y difundido ampliamente en 
 el mundo para el desarrollo de actividades de consultoría, investigación aplicada, investigación teórica y
 como software de gestión para todo tipo de programas de tuberías presurizadas.Si bien fue diseñado para 
 el análisis de sistemas con agua potable, también puede ser utilizado para el análisis de cualquier 
-fluido no compresible con flujo a presión. 
+fluido no compresible con flujo a presión.
 
 La primera versión de EPANET fue lanzada en 1993 y posteriormente se lanzó EPANET 2, versión que dispone
 de código libre en lenguaje C. 
@@ -38,6 +43,8 @@ geometría, la inclusión de información y los análisis simultaneos para disti
 La versión original del programa fue desarrollada en inglés por la EPA y ha sido traducida al español por 
 varias instituciones. En España y Latinoamérica una de las de mayor difusión es la desarrollada por la 
 Universidad Politécnica de Valencia.
+
+### Link de descarga del software. 
 
 # Objetivo principal del curso. 
 El objetivo general de este curso corresponde al estudio y aplicación del software de simulación hidráulica
