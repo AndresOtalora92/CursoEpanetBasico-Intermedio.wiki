@@ -13,71 +13,38 @@
 
 # Introducción. 
 
-Un modelo númerico corresponde Todos los modelos numéricos son representaciones de la física que domina el comportamiento de un sistema. En el caso particular de la hidráulica, existen diferentes aproximaciones numéricas a los fenómenos físicos que determinan el comportamiento del flujo en un canal a superficie libre. En el caso particular del flujo permanente unidimensional, los modelos hidráulicos buscan estimar numéricamente la profundidad de la lámina de agua utilizando los conceptos del flujo gradualmente variado, conservación de la masa y conservaciones de la energía.
+Un modelo númerico corresponde a la representación matemática de los procesos físicos que domina el comportamiento de un sistema. En el caso particular de la hidráulica y especialmente para los problemas dominados por los flujos a presión, existen muchos programas, elaborados con diferentes lenguajes de programación, que buscan lo mismo: la determinación de los parámetros hidráulicos de una red a partir de la solución numérica de las ecuaciones de conservación de la energía y de la conservación de la masa. 
 
-# EPANET. Historia. 
+Uno de los software más utilizados para la modelación de redes hidráulicas a presión en condiciones de flujo permanente, es el software EPANET, software que corresponde al objeto principal del presente curso. 
 
-EPANET es un software de modelación hidráulica de sistemas a presión. Corresponde a un programa de dominio
-púlico, desarrollado por la Agencia de Protección Ambiental de Estados Unidos y difundido ampliamente en 
-el mundo para el desarrollo de actividades de consultoría, investigación aplicada, investigación teórica y
-como software de gestión para todo tipo de programas de tuberías presurizadas.Si bien fue diseñado para 
-el análisis de sistemas con agua potable, también puede ser utilizado para el análisis de cualquier 
-fluido no compresible con flujo a presión.
+Este curso se ha elaborado con el objetivo de proporcionarle al estudiante herramientas para la solución de problemas prácticos de la ingeniería hidráulica utilizando el sofwtare EPANET a partir de tres Módulos o secciones. 
 
-La primera versión de EPANET fue lanzada en 1993 y posteriormente se lanzó EPANET 2, versión que dispone
-de código libre en lenguaje C. 
+El primer módulo corresponde a un repaso básico de algunos conceptos de la hidráulica a presión. El segundo módulo busca que el estudiante comprenda el uso del programa, sus ventanas y herramientas y aprenda como ingresar la información de los diferentes elementos que comprenden un proyecto en EPANET. El tercer módulo busca que el estudiante profundice en las herramientas más complejas integradas en el programa. En este último módulo se analizará con detalle las ecuaciones utilizadas por el software y el uso de elementos particulares de una red de drenaje tales como rociadores y tanques de alimentación asimetricos. También se explicarán las metodologías para la integración del lenguaje de programación PYTHON en los proyectos elaborados en EPANET.
 
-El software permite realizar análisis hidráulicos en sistemas de tuberías presurizadas a partir de las 
-características físicas de las tuberías (longitud, material, coeficiente de rugosidad, diámetro) y la 
-dinámica de los nodos, los cuales puede incluir demandas de caudales (demanda constante o demanda variable).
-
-El software permite integrar, además de las redes de tuberías y nodos, tanques de alimentación, sistemas
-de bombeos y accesorios tipo válvulas a partir de la inclusión de coeficentes de pérdidas localizadas. 
-
-Con el desarrollo de las herramientas computacionales, diseñadores y programadores de todo el mundo han
-elaborado distintas aplicaciones compatibles con el software original, permitiendo una interacción entre
-otros programas tales como: AutoCAD, QGis, ArcGis, SWMM, Python, R, entre otros. Esta interacción de 
-software ha permitido aumentar el volumen de procesamiento, acortando los procesos de construccion de la
-geometría, la inclusión de información y los análisis simultaneos para distintos escenarios. 
-
-La versión original del programa fue desarrollada en inglés por la EPA y ha sido traducida al español por 
-varias instituciones. En España y Latinoamérica una de las de mayor difusión es la desarrollada por la 
-Universidad Politécnica de Valencia.
-
-### Link de descarga del software. 
 
 # Objetivo principal del curso. 
-El objetivo general de este curso corresponde al estudio y aplicación del software de simulación hidráulica
-EPANET, en su versión 2.2 en español. El curso se desarrolla a partir de la solición de diferentes ejercicios
-aplicados tomando como punto de partida los fundamentos básicos de la hidráulica a presión, los conceptos de
-conservación de la energía que incluyen los conceptos de pérdidas localizadas y por fricción y los fundamentos
-de las redes abiertas y redes cerradas en un sistema presurizado.
+El objetivo general de este curso corresponde al estudio y aplicación del software de simulación hidráulica EPANET en su versión 2.2 en español. El curso se desarrolla a partir de la solución de diferentes ejercicios aplicados tomando como punto de partida los fundamentos básicos de la hidráulica a presión, los conceptos de  conservación de la energía y la conservación de la masa y los conceptos que definen el comportamiento hidráulico de las redes abiertas y de las redes cerradas en un sistema presurizado.
 
 # Objetivos secundarios del curso. 
 **1.** Conceptualización de los fundamentos de la hidráulica a presión.
 
 **2.** Análisis de las herramientas básicas del software de EPANET.
 
-**3.** Aplicación del software de EPANET en problemas aplicados para la solución de probloemas en sistemas
-       de flujo a presión.
+**3.** Aplicación del software de EPANET en problemas prácticos de flujo a presión.
 
 **4.** Análisis de de las herramientas avanzadas del software de EPANET.
 
-**5.** Análisis de los resultados para la toma de decisiones utilizando EPANET.
+**5.** Análisis de los resultados para la toma de decisiones, utilizando EPANET.
 
 **6.** Conceptualización y aplicación de algunas herramientas complementarias para la programación de EPANET. 
 
-
 # Contenido Programático
 
-Con base en el alcance del curso y los objetivos de aprendizaje definidos en el apartado anterior se ha 
-dividio el curso en tres módulo. El contenido de estos módulos permite que el estudiante aprenda de manera
-gradual y escalonada el uso y aplicación de las herramientas del software. El estudiante no solo podrá
-aplicar el sofwtare, sino también estará en la capacidad de analizar el orden de magnitud de los resultantes
-y podrá tomar decisiones en futuros diseños o planes de gestión. 
+El contenido del curso, el cual, como ya se mencionó, se ha dividido en tres módulos, permite que el estudiante aprenda de manera gradual y secuencia el uso y aplicación del software EPANET. 
 
-A continuación se presentan el contenido programático, con una pequeña descripción de su temática y de las
-actividades que el estudiante deberá realizar para completarlas. 
+Una vez finalizado este curso el estudiante estará en la capacidad de aplicar el sofwtare EPANET y evaluar los resultados a partir del análisis del orden de magnitud los resultados a partir de la aplicación de los conceptos fundamentales tratados en las primeras actividades.
+
+A continuación, se presenta el contenido programático de los tres módulos que componen el curso. Cada uno de estos módulos está conformado por actividades, distribuidas de tal manera que el estudiante comprenda el contenido. En cada actividad se ha realizado una pequeña descripción de los temas a tratar.
 
 ## Módulo No. 1 - Conceptos básicos de hidráulica a presión
 
