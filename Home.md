@@ -44,7 +44,7 @@ El contenido del curso, el cual, como ya se mencionó, se ha dividido en tres m�
 
 Una vez finalizado este curso el estudiante estará en la capacidad de aplicar el sofwtare EPANET y evaluar los resultados a partir del análisis del orden de magnitud los resultados a partir de la aplicación de los conceptos fundamentales tratados en las primeras actividades.
 
-A continuación, se presenta el contenido programático de los tres módulos que componen el curso. Cada uno de estos módulos está conformado por actividades, distribuidas de tal manera que el estudiante comprenda el contenido. En cada actividad se ha realizado una pequeña descripción de los temas a tratar.
+A continuación, se presenta el contenido programático de los tres módulos que componen el curso. Cada uno de estos módulos está conformado por actividades, distribuidas de tal manera que el estudiante comprenda el contenido. 
 
 ## Módulo No. 1 - Conceptos básicos de hidráulica a presión
 
@@ -92,7 +92,5 @@ A continuación, se presenta el contenido programático de los tres módulos que
 
 # Material del curso por módulos. Notas aclararorias
 
-Tal como se describió anteriormente, se recomienda que el estudiante revise, estudie y analice la 
-información contenida en cada submódulo, siguiendo el orden definido en el contenido programático. En el 
-caso que el estudiante requiera la certificación del cursos,este deberá realizar las actividades 
-y presentarlas al tutor siguiendo las instrucciones del caso.
+Tal como se describió anteriormente, se recomienda que el estudiante revise, estudie y analice la información contenida en cada actividad, siguiendo el orden definido en el contenido programático. En el 
+caso que el estudiante requiera la certificación del curso,este deberá realizar las actividades y presentarlas al tutor siguiendo las instrucciones del caso, en los tiempos establecidos.
